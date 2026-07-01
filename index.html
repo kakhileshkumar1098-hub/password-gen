@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+       <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="min-h-screen flex justify-center items-center bg-linear-to-r from-purple-400 to-blue-400  ">
+    <div class="ring-2 ring-inset ring-black/40 h-34 flex flex-col w-70 pt-2 items-center rounded-t-2xl shadow-lg shadow-black/90">
+        <input type="text" id="password" class="w-[95%] rounded-3xl text-center ring-2 ring-inset ring-black/40 p-3 outline-none shadow-lg shadow-black/50" placeholder=" password generate here " >
+        <i class="fa-solid fa-copy absolute ml-55 mt-3.5 cursor-pointer text-white" onclick="copyPassword()" ></i>
+        <button class="mt-5 bg-linear-to-tl  from-blue-500 to-purple-200 p-2 cursor-pointer hover:text-white rounded-2xl hover:shadow-lg shadow-black" onclick="generatePassword()">Generate password</button>
+    </div>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>
